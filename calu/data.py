@@ -9,7 +9,7 @@ Reglas (cada una tiene su test):
   `clases` o, si las fija cada centro, un periodo `semestre` (sin mezclar en la misma universidad);
 - los periodos de clases no se solapan y los exámenes ordinarios de un semestre empiezan
   después de que empiecen sus clases;
-- hay exactamente un `fin_curso`.
+- hay como mucho un `fin_curso` (algunos calendarios marco, como el de la UB o la US, no lo fijan).
 """
 from __future__ import annotations
 
@@ -145,8 +145,8 @@ def validate(uni: University) -> None:
     for e in uni.events:
         if e.type == "examenes_ordinaria" and e.start <= first_class[e.semester]:
             raise ValidationError(f"{uni.id}: «{e.name}» empieza antes que las clases de su semestre")
-    if sum(e.type == "fin_curso" for e in uni.events) != 1:
-        raise ValidationError(f"{uni.id}: tiene que haber exactamente un `fin_curso`")
+    if sum(e.type == "fin_curso" for e in uni.events) > 1:
+        raise ValidationError(f"{uni.id}: hay más de un `fin_curso`")
 
 
 def load(path: Path) -> University:

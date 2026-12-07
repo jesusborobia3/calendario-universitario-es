@@ -49,7 +49,7 @@ def test_real_data_loads():
     (lambda r: r["events"][2].update(start="2026-12-01"), "solapan"),
     (lambda r: r["events"].pop(2), "algún semestre"),
     (lambda r: r["events"][1].update(start="2026-09-01"), "antes que las clases"),
-    (lambda r: r["events"].pop(3), "exactamente un"),
+    (lambda r: r["events"].append(dict(r["events"][3])), "más de un"),
     (lambda r: r.update(programs=["doctorado"]), "programas"),
     (lambda r: r.update(course="26-27"), "curso"),
     (lambda r: r.pop("region"), "region"),
@@ -102,3 +102,27 @@ def test_uca_sin_clases_generales():
     sem = sorted((e.start, e.end) for e in uca.events if e.type == "semestre")
     assert sem == [(dt.date(2026, 9, 21), dt.date(2027, 2, 7)), (dt.date(2027, 2, 8), dt.date(2027, 7, 31))]
     assert any("Anexo II" in n for n in uca.notes)
+
+
+def test_us_key_dates_caso_general():
+    us = {u.id: u for u in load_all()}["us"]
+    by = {(e.type, e.semester): e for e in us.events}
+    assert (by[("clases", 1)].start, by[("clases", 1)].end) == (dt.date(2026, 9, 7), dt.date(2026, 12, 18))
+    assert (by[("clases", 2)].start, by[("clases", 2)].end) == (dt.date(2027, 1, 26), dt.date(2027, 5, 24))
+    assert by[("examenes_ordinaria", 1)].end == dt.date(2027, 1, 25)
+    assert by[("examenes_extraordinaria", 2)].end == dt.date(2027, 7, 10)
+    assert not any(e.type == "fin_curso" for e in us.events)
+    assert any("caso excepcional" in n for n in us.notes)
+
+
+def test_ub_marco_sin_fin_de_curso():
+    ub = {u.id: u for u in load_all()}["ub"]
+    sem = sorted((e.start, e.end) for e in ub.events if e.type == "semestre")
+    assert sem == [(dt.date(2026, 9, 14), dt.date(2027, 1, 29)), (dt.date(2027, 2, 1), dt.date(2027, 6, 30))]
+    assert {e.start for e in ub.events if e.type == "examenes_ordinaria"} == {dt.date(2027, 1, 8), dt.date(2027, 6, 1)}
+    assert not any(e.type == "fin_curso" for e in ub.events)
+
+
+def test_fin_curso_opcional():
+    raw = mod(lambda r: r["events"].pop(3))
+    assert not any(e.type == "fin_curso" for e in parse(raw).events)

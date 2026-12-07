@@ -1,0 +1,33 @@
+# Universitat de Barcelona, curs 2026-2027. Calendari marc de grau i màster (Consell de Govern del 10-12-2025), págs. 3 y 5.
+# La UB integra docencia y evaluación continuada en el mismo periodo, así que se usan periodos `semestre`.
+id: ub
+name: Universitat de Barcelona
+short: UB
+region: ES-CT
+course: 2026-2027
+programs: [grado]
+sources:
+  marc:
+    title: "Calendari marc dels ensenyaments universitaris oficials de grau i màster i dels ensenyaments propis de pregrau, curs 2026-2027 (UB; aprovat pel Consell de Govern el 10-12-2025)"
+    url: https://www.ub.edu/acad/noracad/calendarimarc2627.pdf
+    published: 2025-12-12   # Last-Modified del PDF
+    sha256: 1722c2413a6603f5d0f152cdb11555e3ea5037d511b69e20b768cc7c550e0e2f
+notes:
+  - "Es un calendario marco: cada centro fija la reevaluación, su fiesta patronal, los puentes y cualquier excepción a estas fechas."
+  - "La docencia del segundo semestre empieza entre el 1 y el 8-02-2027 según el centro; aquí se pone el 1-02."
+  - "La evaluación única es para quien renuncia a la evaluación continuada; la reevaluación (segunda oportunidad) la fija cada centro y no se incluye."
+  - "Festivos locales de Barcelona; en los campus de otras localidades cambian. Cada centro puede fijar además una fiesta institucional."
+  - "El calendario marco no fija una fecha de fin de curso."
+events:
+  - {type: semestre, start: 2026-09-14, end: 2027-01-29, semester: 1, name: "Primer semestre (docencia y evaluación continuada)", source: marc, ref: "1. Primer semestre: docència, inici 14 de setembre de 2026, final 29 de gener de 2027"}
+  - {type: festivo, start: 2026-09-24, name: "La Mercè (fiesta local de Barcelona)", source: marc, ref: "4. Festius de la ciutat de Barcelona: 24 de setembre de 2026"}
+  - {type: festivo, start: 2026-10-12, name: "Fiesta Nacional de España", source: marc, ref: "4. Calendari de festius: 12 d'octubre de 2026"}
+  - {type: festivo, start: 2026-12-08, name: "Inmaculada Concepción", source: marc, ref: "4. Calendari de festius: 8 de desembre de 2026"}
+  - {type: vacaciones, start: 2026-12-24, end: 2027-01-07, name: "Navidad", source: marc, ref: "4. Nadal: del 24 de desembre de 2026 al 7 de gener de 2027"}
+  - {type: examenes_ordinaria, start: 2027-01-08, end: 2027-01-29, semester: 1, name: "Evaluación única del primer semestre", source: marc, ref: "1. Primer semestre: avaluació única del 8 al 29 de gener de 2027"}
+  - {type: semestre, start: 2027-02-01, end: 2027-06-30, semester: 2, name: "Segundo semestre (docencia y evaluación continuada)", source: marc, ref: "1. Segon semestre: docència, inici de l'1 al 8 de febrer de 2027, final 30 de juny de 2027"}
+  - {type: vacaciones, start: 2027-03-22, end: 2027-03-29, name: "Semana Santa", source: marc, ref: "4. Setmana Santa: del 22 al 29 de març de 2027"}
+  - {type: no_lectivo, start: 2027-04-23, name: "Sant Jordi (fiesta institucional)", source: marc, ref: "5. Festes institucionals: 23 d'abril de 2027, dia no lectiu"}
+  - {type: festivo, start: 2027-05-17, name: "Lunes de Pascua Granada (fiesta local de Barcelona)", source: marc, ref: "4. Festius de la ciutat de Barcelona: 17 de maig de 2027"}
+  - {type: examenes_ordinaria, start: 2027-06-01, end: 2027-06-30, semester: 2, name: "Evaluación única del segundo semestre", source: marc, ref: "1. Segon semestre: avaluació única de l'1 al 30 de juny de 2027"}
+  - {type: festivo, start: 2027-06-24, name: "Sant Joan", source: marc, ref: "4. Calendari de festius: 24 de juny de 2027"}

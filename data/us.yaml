@@ -1,0 +1,40 @@
+# Universidad de Sevilla, curso 2026-2027. Anexo del Acuerdo 10.3/CG de 14-04-2026 (BOUS 12/2026, págs. 1080-1085).
+# Se usa el «caso general» de grado; el «caso excepcional» va en notes.
+id: us
+name: Universidad de Sevilla
+short: US
+region: ES-AN
+course: 2026-2027
+programs: [grado]
+sources:
+  bous:
+    title: "Acuerdo 10.3/CG 14-4-26, por el que se aprueba el Calendario Académico para el Curso 2026-2027 (BOUS núm. 12/2026, de 17 de abril)"
+    url: https://www.us.es/sites/default/files/secretaria-general/bous/files/2026_12_03Acuerdo10.3CG2026.04.14_firmado_0.pdf
+    published: 2026-04-17
+    sha256: a7c0869413da2091bf721469efa8b6beeaa247fedaa352569cc35a438e201855
+notes:
+  - "Fechas del «caso general» de grado. En el «caso excepcional» (centros con dos semanas de exámenes en enero) los exámenes del primer cuatrimestre son del 8 al 18-01-2027 y las clases del segundo, del 19-01 al 17-05-2027, con exámenes desde el 18-05."
+  - "La segunda convocatoria de las asignaturas del primer cuatrimestre puede ir del 25-05 al 14-06 o del 28-06 al 10-07-2027, según el centro."
+  - "Los centros pueden usar del 12 al 15-07-2027 para la 2.ª convocatoria y del 14 al 26-06-2027 para la 2.ª convocatoria del primer cuatrimestre."
+  - "La fecha de la apertura solemne del curso está por determinar. El Corpus (27-05-2027) es fiesta local de Sevilla."
+  - "El acuerdo no fija una fecha de fin de curso; las actas de la 2.ª convocatoria se cierran el 30-07-2027."
+  - "El máster tiene otras fechas en el mismo anexo (clases del 5-10-2026 al 3-02-2027 y del 15-02 al 11-06-2027) y no se incluye."
+events:
+  - {type: clases, start: 2026-09-07, end: 2026-12-18, semester: 1, name: "Clases del primer cuatrimestre", source: bous, ref: "5.3. Periodos de clases: del 7 (L) de septiembre de 2026 al 18 (V) de diciembre de 2026"}
+  - {type: festivo, start: 2026-10-12, name: "Fiesta Nacional de España", source: bous, ref: "Calendario de fiestas: 12 de octubre de 2026 (L)"}
+  - {type: examenes_extraordinaria, start: 2026-10-13, end: 2026-10-31, name: "Tercera convocatoria (todas las asignaturas)", source: bous, ref: "5.4. Tercera: del 13 (M) al 31 (S) de octubre de 2026"}
+  - {type: festivo, start: 2026-11-02, name: "Lunes siguiente a Todos los Santos", source: bous, ref: "Calendario de fiestas: 2 de noviembre de 2026 (L)"}
+  - {type: festivo, start: 2026-12-07, name: "Lunes siguiente al Día de la Constitución", source: bous, ref: "Calendario de fiestas: 7 de diciembre de 2026 (L)"}
+  - {type: festivo, start: 2026-12-08, name: "Inmaculada Concepción", source: bous, ref: "Calendario de fiestas: 8 de diciembre de 2026 (M)"}
+  - {type: vacaciones, start: 2026-12-19, end: 2027-01-06, name: "Vacaciones de Navidad", source: bous, ref: "Periodos no lectivos: del 19 (S) de diciembre de 2026 al 6 (X) de enero de 2027"}
+  - {type: examenes_ordinaria, start: 2027-01-08, end: 2027-01-25, semester: 1, name: "Exámenes del primer cuatrimestre (primera convocatoria)", source: bous, ref: "5.4. Primera, primer cuatrimestre, caso general: del 8 (V) al 25 (L) de enero de 2027"}
+  - {type: no_lectivo, start: 2027-01-28, name: "Santo Tomás de Aquino", source: bous, ref: "Días no lectivos: 28 de enero de 2027 (J)"}
+  - {type: clases, start: 2027-01-26, end: 2027-05-24, semester: 2, name: "Clases del segundo cuatrimestre", source: bous, ref: "5.3. Caso general: del 26 (M) de enero 2027 al 24 (L) de mayo de 2027"}
+  - {type: festivo, start: 2027-03-01, name: "Lunes siguiente al Día de Andalucía", source: bous, ref: "Calendario de fiestas: 1 de marzo de 2027 (L)"}
+  - {type: vacaciones, start: 2027-03-21, end: 2027-03-28, name: "Semana Santa", source: bous, ref: "Periodos no lectivos: del 21 (D) al 28 (D) de marzo de 2027"}
+  - {type: no_lectivo, start: 2027-04-12, end: 2027-04-18, name: "Feria de Sevilla", source: bous, ref: "Periodos no lectivos: del 12 (L) al 18 (D) de abril de 2027"}
+  - {type: festivo, start: 2027-05-01, name: "Fiesta del Trabajo", source: bous, ref: "Calendario de fiestas: 1 de mayo de 2027 (S)"}
+  - {type: examenes_ordinaria, start: 2027-05-25, end: 2027-06-14, semester: 2, name: "Exámenes del segundo cuatrimestre y anuales (primera convocatoria)", source: bous, ref: "5.4. Primera, segundo cuatrimestre y anuales, caso general: del 25 (M) de mayo al 14 (L) de junio de 2027"}
+  - {type: no_lectivo, start: 2027-05-27, name: "Corpus Christi (fiesta local)", source: bous, ref: "Calendario de fiestas: 27 de mayo de 2027 (J)"}
+  - {type: examenes_extraordinaria, start: 2027-06-28, end: 2027-07-10, semester: 2, name: "Segunda convocatoria (segundo cuatrimestre y anuales)", source: bous, ref: "5.4. Segunda: del 28 (L) de junio al 10 (S) de julio de 2027"}
+  - {type: vacaciones, start: 2027-08-01, end: 2027-08-31, name: "Periodo estival", source: bous, ref: "Periodos no lectivos: del 1 (D) al 31 (M) de agosto de 2027"}

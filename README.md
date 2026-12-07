@@ -14,6 +14,8 @@ Cada fecha sale del PDF oficial que aprueba la universidad, con su enlace y el s
 | Universidad de Alcalá (UAH) | grado | [PDF](https://www.uah.es/export/shared/es/admision-y-ayudas/.galleries/Descargas-Matricula/Calendario-Academico_2026-2027.pdf) |
 | Universidad de Granada (UGR) | grado | [PDF](https://secretariageneral.ugr.es/sites/webugr/secretariageneral/public/ficheros/puntoCGh_calendarioacademico2627.pdf) |
 | Universidad de Cádiz (UCA) | grado (semestres y periodos inhábiles; clases y exámenes, según el centro) | [PDF](https://secretariageneral.uca.es/wp-content/uploads/2026/06/Calendario_academico_26-27_version_actualizada_26mayo2026.pdf) |
+| Universidad de Sevilla (US) | grado (caso general) | [BOUS 12/2026](https://www.us.es/sites/default/files/secretaria-general/bous/files/2026_12_03Acuerdo10.3CG2026.04.14_firmado_0.pdf) |
+| Universitat de Barcelona (UB) | grado (calendario marco: semestres y evaluación única; la reevaluación, según el centro) | [PDF](https://www.ub.edu/acad/noracad/calendarimarc2627.pdf) |
 
 ¿Falta la tuya? Copia `data/uv.yaml`, cambia las fechas por las del PDF oficial y abre una PR. El validador exige la URL https del PDF, la fecha de publicación y su sha256 (`sha256sum archivo.pdf`).
 
