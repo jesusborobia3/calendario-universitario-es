@@ -1,0 +1,30 @@
+# Universidad de Cádiz, curso 2026-2027. Calendario académico oficial (versión actualizada del 26-05-2026), págs. 2-7.
+# La UCA no fija fechas de clases ni de exámenes generales: cada centro las fija en el Anexo II.
+# Por eso se usan periodos `semestre` (periodo hábil) en lugar de `clases`.
+id: uca
+name: Universidad de Cádiz
+short: UCA
+region: ES-AN
+course: 2026-2027
+programs: [grado]
+sources:
+  calendario:
+    title: "Calendario académico oficial, curso 2026/2027 (Vicerrectorado de Estudiantes, UCA; aprobado en Consejo de Gobierno el 27-04-2026, BOUCA 458; versión actualizada del 26-05-2026)"
+    url: https://secretariageneral.uca.es/wp-content/uploads/2026/06/Calendario_academico_26-27_version_actualizada_26mayo2026.pdf
+    published: 2026-06-09   # Last-Modified del PDF
+    sha256: 071370fa20076f49e46504103b1ff8131eed5677c440fb7712574704c7f71bba
+notes:
+  - "Las clases y los exámenes de febrero y junio los fija cada centro en el Anexo II del PDF; aquí solo van los semestres como periodo hábil."
+  - "Las clases del primer semestre empiezan entre el 21 y el 28-09-2026 según el centro; las del segundo, el 8-02-2027 (el 15-02 en el campus de Cádiz y en los centros de Puerto Real con semana de Carnaval)."
+  - "Las semanas de feria de Jerez, Puerto Real y Algeciras están por determinar; las fiestas de cada centro tampoco se incluyen."
+  - "Calendario de grado; el de máster va en el mismo PDF con otras fechas (curso del 18-09-2026 al 18-09-2027)."
+events:
+  - {type: semestre, start: 2026-09-21, end: 2027-02-07, semester: 1, name: "Primer semestre (periodo hábil; clases y exámenes según tu centro)", source: calendario, ref: "Cuadro resumen de grados: primer semestre (hasta el 14-02 en el campus de Cádiz)"}
+  - {type: vacaciones, start: 2026-12-23, end: 2027-01-06, name: "Navidad (periodo inhábil)", source: calendario, ref: "Período inhábil académico, a)"}
+  - {type: no_lectivo, start: 2027-01-28, name: "Santo Tomás de Aquino (festivo universitario)", source: calendario, ref: "Celebraciones universitarias, 2.2"}
+  - {type: semestre, start: 2027-02-08, end: 2027-07-31, semester: 2, name: "Segundo semestre (periodo hábil; clases y exámenes según tu centro)", source: calendario, ref: "Cuadro resumen de grados: segundo semestre (desde el 15-02 en el campus de Cádiz)"}
+  - {type: vacaciones, start: 2027-02-08, end: 2027-02-14, name: "Carnaval de Cádiz (solo campus de Cádiz y centros de Puerto Real que lo elijan)", source: calendario, ref: "Período inhábil académico, d)"}
+  - {type: vacaciones, start: 2027-03-21, end: 2027-03-28, name: "Semana Santa (periodo inhábil)", source: calendario, ref: "Período inhábil académico, b)"}
+  - {type: vacaciones, start: 2027-08-01, end: 2027-08-31, name: "Agosto (periodo inhábil)", source: calendario, ref: "Período inhábil académico, c)"}
+  - {type: examenes_extraordinaria, start: 2027-09-01, end: 2027-09-10, name: "Convocatoria de septiembre", source: calendario, ref: "Cuadro resumen de grados: período de evaluación de septiembre"}
+  - {type: fin_curso, start: 2027-09-19, name: "Fin del curso 2026/2027", source: calendario, ref: "Disposiciones generales: fin del curso"}

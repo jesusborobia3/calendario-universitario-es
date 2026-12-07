@@ -20,6 +20,7 @@ DISCLAIMER = ("Calendario académico general de la universidad. Tu facultad pued
               "manda el calendario de tu centro.")
 TYPE_LABELS = {
     "clases": "Clases",
+    "semestre": "Semestre",
     "examenes_ordinaria": "Exámenes (ordinaria)",
     "examenes_extraordinaria": "Exámenes (extraordinaria)",
     "vacaciones": "Periodo no lectivo",
@@ -85,7 +86,7 @@ def to_ics(u: University) -> str:
     ]
     ts = stamp(u)
     for e in sorted_events(u):
-        transp = "TRANSPARENT" if e.type in ("clases", "vacaciones") else "OPAQUE"
+        transp = "TRANSPARENT" if e.type in ("clases", "semestre", "vacaciones") else "OPAQUE"
         lines += [
             "BEGIN:VEVENT",
             f"UID:{event_uid(u, e)}",

@@ -5,7 +5,8 @@ Reglas (cada una tiene su test):
 - cada fuente es https, trae fecha de publicación y el sha256 del PDF que se leyó;
 - los tipos de evento son conocidos y `end` >= `start`;
 - las fechas caen dentro del curso (1-09 del primer año a 30-09 del segundo);
-- `clases` y `examenes_ordinaria` llevan semestre (1 o 2) y hay clases de los dos;
+- `clases`, `semestre` y `examenes_ordinaria` llevan semestre (1 o 2) y cada semestre tiene
+  `clases` o, si las fija cada centro, un periodo `semestre` (sin mezclar en la misma universidad);
 - los periodos de clases no se solapan y los exámenes ordinarios de un semestre empiezan
   después de que empiecen sus clases;
 - hay exactamente un `fin_curso`.
@@ -25,6 +26,7 @@ DATA = ROOT / "data"
 
 TYPES = (
     "clases",
+    "semestre",
     "examenes_ordinaria",
     "examenes_extraordinaria",
     "vacaciones",
@@ -32,7 +34,7 @@ TYPES = (
     "no_lectivo",
     "fin_curso",
 )
-SEMESTER_REQUIRED = ("clases", "examenes_ordinaria")
+SEMESTER_REQUIRED = ("clases", "semestre", "examenes_ordinaria")
 PROGRAMS = ("grado", "master")
 
 
@@ -129,7 +131,11 @@ def validate(uni: University) -> None:
     for e in uni.events:
         if e.start < lo or e.end > hi:
             raise ValidationError(f"{uni.id}: «{e.name}» cae fuera del curso {uni.course}")
-    clases = sorted((e for e in uni.events if e.type == "clases"), key=lambda e: e.start)
+    kinds = {e.type for e in uni.events} & {"clases", "semestre"}
+    if len(kinds) != 1:
+        raise ValidationError(f"{uni.id}: usa `clases` o `semestre`, uno de los dos")
+    kind = kinds.pop()
+    clases = sorted((e for e in uni.events if e.type == kind), key=lambda e: e.start)
     if {e.semester for e in clases} != {1, 2}:
         raise ValidationError(f"{uni.id}: faltan las clases de algún semestre")
     for a, b in zip(clases, clases[1:]):

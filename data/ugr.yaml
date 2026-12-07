@@ -1,0 +1,29 @@
+# Universidad de Granada, curso 2026-2027. Calendario marco de los estudios de grado (apartado 1 del PDF, págs. 3-5).
+id: ugr
+name: Universidad de Granada
+short: UGR
+region: ES-AN
+course: 2026-2027
+programs: [grado]
+sources:
+  calendario:
+    title: "Calendario académico de enseñanzas de grado y máster universitario, curso 2026/2027 (Vicerrectorado de Ordenación Académica y Profesorado, UGR; aprobado en Consejo de Gobierno el 7-05-2026, BOUGR 324)"
+    url: https://secretariageneral.ugr.es/sites/webugr/secretariageneral/public/ficheros/puntoCGh_calendarioacademico2627.pdf
+    published: 2026-07-08   # Last-Modified del PDF
+    sha256: 838585ee752504a3a1b9f7eb6db54800f499e09f0c3b45e587b8e19804b4c761
+notes:
+  - "Es el calendario marco: cada Facultad o Escuela fija el día exacto de cada examen y su fiesta patronal."
+  - "En los campus de Ceuta y Melilla las clases del segundo semestre acaban el 28-05-2027 y los festivos autonómicos y locales de Granada se sustituyen por los de cada ciudad."
+  - "Hay una convocatoria especial del 3 al 18-11-2026, solo para quien cumpla sus requisitos; no se incluye."
+  - "El máster tiene su propio calendario marco (apartado 2 del PDF) y no se incluye."
+events:
+  - {type: clases, start: 2026-09-14, end: 2026-12-22, semester: 1, name: "Clases del primer semestre", source: calendario, ref: "Primer semestre: 14.09.2026 y 22.12.2026"}
+  - {type: vacaciones, start: 2026-12-23, end: 2027-01-07, name: "Vacaciones de Navidad", source: calendario, ref: "Primer semestre: 23.12.2026 a 07.01.2027"}
+  - {type: no_lectivo, start: 2027-01-08, name: "Sin pruebas de evaluación (preparación de exámenes)", source: calendario, ref: "Primer semestre: 08.01.2027"}
+  - {type: examenes_ordinaria, start: 2027-01-11, end: 2027-01-25, semester: 1, name: "Exámenes del primer semestre (convocatoria ordinaria)", source: calendario, ref: "Primer semestre: 11.01.2027 a 25.01.2027"}
+  - {type: examenes_extraordinaria, start: 2027-02-03, end: 2027-02-12, semester: 1, name: "Exámenes del primer semestre (convocatoria extraordinaria)", source: calendario, ref: "Primer semestre: 03.02.2027 a 12.02.2027"}
+  - {type: clases, start: 2027-02-15, end: 2027-05-31, semester: 2, name: "Clases del segundo semestre", source: calendario, ref: "Segundo semestre: 15.02.2027 y 31.05.2027 (Ceuta y Melilla: 28.05.2027)"}
+  - {type: vacaciones, start: 2027-03-22, end: 2027-03-29, name: "Vacaciones de Semana Santa", source: calendario, ref: "Segundo semestre: 22.03.2027 a 29.03.2027"}
+  - {type: examenes_ordinaria, start: 2027-06-04, end: 2027-06-18, semester: 2, name: "Exámenes del segundo semestre (convocatoria ordinaria)", source: calendario, ref: "Segundo semestre: 04.06.2027 a 18.06.2027"}
+  - {type: examenes_extraordinaria, start: 2027-07-02, end: 2027-07-15, semester: 2, name: "Exámenes del segundo semestre (convocatoria extraordinaria, con TFG y prácticas)", source: calendario, ref: "Segundo semestre: 02.07.2027 a 15.07.2027"}
+  - {type: fin_curso, start: 2027-08-31, name: "Fin del curso académico", source: calendario, ref: "Principios: «fecha de finalización del curso académico el 31 de agosto de 2027»"}

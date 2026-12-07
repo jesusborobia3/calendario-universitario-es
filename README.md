@@ -4,7 +4,7 @@ El calendario académico 2026-2027 de las universidades españolas en ICS, JSON 
 
 Cada fecha sale del PDF oficial que aprueba la universidad, con su enlace y el sha256 del archivo que se leyó. Las universidades lo publican solo en PDF; aquí está en un formato que puedes suscribir en Google Calendar, Outlook o el móvil.
 
-**Ojo:** es el calendario general. Muchas facultades fijan sus propias fechas de examen y su fiesta de centro. Si no coinciden, manda el de tu facultad.
+**Ojo:** es el calendario general. Si la universidad deja las clases a cada centro (como la UCA), solo verás el semestre como periodo hábil (`semestre`), sin clases ni exámenes ordinarios. Muchas facultades fijan sus propias fechas de examen y su fiesta de centro. Si no coinciden, manda el de tu facultad.
 
 ## Universidades
 
@@ -12,6 +12,8 @@ Cada fecha sale del PDF oficial que aprueba la universidad, con su enlace y el s
 |---|---|---|
 | Universitat de València (UV) | grado y máster | [PDF](https://www.uv.es/graus/calendaris/calendari-academic-26-27.pdf) |
 | Universidad de Alcalá (UAH) | grado | [PDF](https://www.uah.es/export/shared/es/admision-y-ayudas/.galleries/Descargas-Matricula/Calendario-Academico_2026-2027.pdf) |
+| Universidad de Granada (UGR) | grado | [PDF](https://secretariageneral.ugr.es/sites/webugr/secretariageneral/public/ficheros/puntoCGh_calendarioacademico2627.pdf) |
+| Universidad de Cádiz (UCA) | grado (semestres y periodos inhábiles; clases y exámenes, según el centro) | [PDF](https://secretariageneral.uca.es/wp-content/uploads/2026/06/Calendario_academico_26-27_version_actualizada_26mayo2026.pdf) |
 
 ¿Falta la tuya? Copia `data/uv.yaml`, cambia las fechas por las del PDF oficial y abre una PR. El validador exige la URL https del PDF, la fecha de publicación y su sha256 (`sha256sum archivo.pdf`).
 

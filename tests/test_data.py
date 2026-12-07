@@ -71,3 +71,34 @@ def test_uah_extraordinaria_por_cuatrimestre():
     uah = {u.id: u for u in load_all()}["uah"]
     ex = sorted(e.start for e in uah.events if e.type == "examenes_extraordinaria")
     assert ex == [dt.date(2027, 6, 10), dt.date(2027, 6, 24)]
+
+
+def test_semestre_en_lugar_de_clases():
+    def as_sem(r):
+        for e in r["events"]:
+            if e["type"] == "clases":
+                e["type"] = "semestre"
+    parse(mod(as_sem))  # válido: cada semestre tiene su periodo hábil
+
+
+def test_rejects_mezcla_clases_y_semestre():
+    with pytest.raises(ValidationError, match="uno de los dos"):
+        parse(mod(lambda r: r["events"][0].update(type="semestre")))
+
+
+def test_ugr_key_dates():
+    ugr = {u.id: u for u in load_all()}["ugr"]
+    by = {(e.type, e.semester): e for e in ugr.events}
+    assert by[("clases", 1)].start == dt.date(2026, 9, 14)
+    assert by[("clases", 2)].end == dt.date(2027, 5, 31)
+    assert by[("examenes_ordinaria", 2)].start == dt.date(2027, 6, 4)
+    assert by[("examenes_extraordinaria", 1)].end == dt.date(2027, 2, 12)
+
+
+def test_uca_sin_clases_generales():
+    uca = {u.id: u for u in load_all()}["uca"]
+    types = {e.type for e in uca.events}
+    assert "clases" not in types and "examenes_ordinaria" not in types
+    sem = sorted((e.start, e.end) for e in uca.events if e.type == "semestre")
+    assert sem == [(dt.date(2026, 9, 21), dt.date(2027, 2, 7)), (dt.date(2027, 2, 8), dt.date(2027, 7, 31))]
+    assert any("Anexo II" in n for n in uca.notes)
