@@ -1,0 +1,34 @@
+# Universidad de Alcalá, curso 2026-2027. Solo grados (G): cada máster fija sus fechas dentro de unos márgenes.
+id: uah
+name: Universidad de Alcalá
+short: UAH
+region: ES-MD
+course: 2026-2027
+programs: [grado]
+sources:
+  calendario:
+    title: "Calendario académico 2026-2027 (Vicerrectorado de Estudios Oficiales, Universidad de Alcalá)"
+    url: https://www.uah.es/export/shared/es/admision-y-ayudas/.galleries/Descargas-Matricula/Calendario-Academico_2026-2027.pdf
+    published: 2026-09-09   # Last-Modified del PDF
+    sha256: 334ee271edaf6e1df009478fb1ebbfd1ac170e3f2250e10e5c49381e9ef6dad9
+notes:
+  - "Los grados de Guadalajara empiezan el 9 de septiembre de 2026."
+  - "Las fiestas locales de cada campus (Alcalá, Guadalajara, Madrid y Torrejón) no están incluidas."
+  - "Las fechas de examen incluyen los sábados y dependen del calendario definitivo de fiestas locales y regionales."
+  - "El fin de curso (31-08-2027) está pendiente de confirmación según el propio PDF."
+events:
+  - {type: clases, start: 2026-09-07, end: 2026-12-18, semester: 1, name: "Clases del primer cuatrimestre", source: calendario, ref: "Clases, 1.er cuatrimestre"}
+  - {type: festivo, start: 2026-10-12, name: "Fiesta Nacional de España", source: calendario, ref: "Festivos"}
+  - {type: festivo, start: 2026-11-02, name: "Traslado de Todos los Santos", source: calendario, ref: "Festivos"}
+  - {type: festivo, start: 2026-12-07, end: 2026-12-08, name: "Constitución (traslado) e Inmaculada", source: calendario, ref: "Festivos"}
+  - {type: vacaciones, start: 2026-12-21, end: 2027-01-07, name: "Periodo no lectivo de Navidad", source: calendario, ref: "Periodo no lectivo"}
+  - {type: examenes_ordinaria, start: 2027-01-08, end: 2027-01-21, semester: 1, name: "Exámenes del primer cuatrimestre (convocatoria ordinaria)", source: calendario, ref: "Exámenes"}
+  - {type: clases, start: 2027-01-25, end: 2027-05-14, semester: 2, name: "Clases del segundo cuatrimestre", source: calendario, ref: "Clases, 2.º cuatrimestre"}
+  - {type: no_lectivo, start: 2027-01-28, name: "Santo Tomás de Aquino", source: calendario, ref: "Días no lectivos"}
+  - {type: vacaciones, start: 2027-03-22, end: 2027-03-29, name: "Periodo no lectivo de Semana Santa", source: calendario, ref: "Periodo no lectivo"}
+  - {type: festivo, start: 2027-05-01, name: "Día Internacional de los Trabajadores", source: calendario, ref: "Festivos"}
+  - {type: examenes_ordinaria, start: 2027-05-17, end: 2027-05-29, semester: 2, name: "Exámenes del segundo cuatrimestre (convocatoria ordinaria)", source: calendario, ref: "Exámenes"}
+  - {type: examenes_extraordinaria, start: 2027-06-10, end: 2027-06-23, semester: 1, name: "Exámenes del primer cuatrimestre (convocatoria extraordinaria)", source: calendario, ref: "Exámenes"}
+  - {type: examenes_extraordinaria, start: 2027-06-24, end: 2027-07-07, semester: 2, name: "Exámenes del segundo cuatrimestre (convocatoria extraordinaria)", source: calendario, ref: "Exámenes"}
+  - {type: vacaciones, start: 2027-08-01, end: 2027-08-31, name: "Periodo no lectivo de verano", source: calendario, ref: "Periodo no lectivo"}
+  - {type: fin_curso, start: 2027-08-31, name: "Fin de curso (pendiente de confirmación)", source: calendario, ref: "Fin de curso"}

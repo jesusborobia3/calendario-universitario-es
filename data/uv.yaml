@@ -1,0 +1,25 @@
+# Universitat de València, curso 2026-2027.
+# Fechas de la tabla resumen del calendario académico general (página 1, en valenciano; la 2 es la versión en castellano).
+id: uv
+name: Universitat de València
+short: UV
+region: ES-VC
+course: 2026-2027
+programs: [grado, master]
+sources:
+  calendario:
+    title: "Calendari acadèmic, curs 2026-2027 (Universitat de València)"
+    url: https://www.uv.es/graus/calendaris/calendari-academic-26-27.pdf
+    published: 2026-03-30   # Last-Modified del PDF
+    sha256: bef259837105f122c29260f61bba6b97f66beb59474b5a2b9519ebb0d400884d
+notes:
+  - "Los festivos y días no lectivos solo vienen marcados en color en el calendario gráfico; no están incluidos."
+  - "Cada centro puede proponer cambios (comisión de titulación y Junta de Centro) y su fiesta propia (se propone el 7-12-2026)."
+  - "Entre la primera y la segunda convocatoria de una asignatura debe haber al menos 21 días naturales."
+events:
+  - {type: clases, start: 2026-09-14, end: 2026-12-23, semester: 1, name: "Clases del primer semestre", source: calendario, ref: "Període de classes"}
+  - {type: examenes_ordinaria, start: 2027-01-11, end: 2027-01-29, semester: 1, name: "Exámenes del primer semestre (1.ª convocatoria)", source: calendario, ref: "Exàmens"}
+  - {type: clases, start: 2027-02-01, end: 2027-05-21, semester: 2, name: "Clases del segundo semestre", source: calendario, ref: "Període de classes"}
+  - {type: examenes_ordinaria, start: 2027-05-24, end: 2027-06-11, semester: 2, name: "Exámenes del segundo semestre (1.ª convocatoria)", source: calendario, ref: "Exàmens"}
+  - {type: examenes_extraordinaria, start: 2027-06-14, end: 2027-07-02, name: "Exámenes de 2.ª convocatoria (ambos semestres)", source: calendario, ref: "Exàmens"}
+  - {type: fin_curso, start: 2027-09-17, name: "Fin del curso a efectos de cierre de expedientes", source: calendario, ref: "Nota al pie"}

@@ -1,0 +1,29 @@
+# calendario-universitario-es
+
+El calendario académico 2026-2027 de las universidades españolas en ICS, JSON y CSV: clases de cada cuatrimestre, ventanas de exámenes (ordinaria y extraordinaria), periodos no lectivos y fin de curso.
+
+Cada fecha sale del PDF oficial que aprueba la universidad, con su enlace y el sha256 del archivo que se leyó. Las universidades lo publican solo en PDF; aquí está en un formato que puedes suscribir en Google Calendar, Outlook o el móvil.
+
+**Ojo:** es el calendario general. Muchas facultades fijan sus propias fechas de examen y su fiesta de centro. Si no coinciden, manda el de tu facultad.
+
+## Universidades
+
+| Universidad | Programas | Fuente |
+|---|---|---|
+| Universitat de València (UV) | grado y máster | [PDF](https://www.uv.es/graus/calendaris/calendari-academic-26-27.pdf) |
+| Universidad de Alcalá (UAH) | grado | [PDF](https://www.uah.es/export/shared/es/admision-y-ayudas/.galleries/Descargas-Matricula/Calendario-Academico_2026-2027.pdf) |
+
+¿Falta la tuya? Copia `data/uv.yaml`, cambia las fechas por las del PDF oficial y abre una PR. El validador exige la URL https del PDF, la fecha de publicación y su sha256 (`sha256sum archivo.pdf`).
+
+## Uso
+
+```sh
+python -m venv .venv && .venv/bin/pip install -r requirements.txt
+.venv/bin/python -m calu validate   # comprueba los YAML
+.venv/bin/python -m calu build      # genera dist/ics/<id>.ics, dist/universidades.json y dist/eventos.csv
+.venv/bin/python -m pytest
+```
+
+## Licencia
+
+Código MIT. Los datos son hechos tomados de documentos públicos de cada universidad; el enlace a la fuente va en cada evento.
