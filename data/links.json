@@ -1,0 +1,77 @@
+{
+ "checked": "2026-12-09",
+ "links": {
+  "https://bouc.ucm.es/completos/2026/5.pdf": {
+   "fails": 0,
+   "state": "ok",
+   "status": 200,
+   "where": [
+    "ucm:bouc5"
+   ]
+  },
+  "https://portal.sede.uva.es/documento-tablon/c286a9ab-fee8-4feb-8f9d-08f8ddfea94f": {
+   "fails": 0,
+   "state": "ok",
+   "status": 200,
+   "where": [
+    "uva:sede"
+   ]
+  },
+  "https://secretariageneral.uca.es/wp-content/uploads/2026/06/Calendario_academico_26-27_version_actualizada_26mayo2026.pdf": {
+   "fails": 0,
+   "state": "ok",
+   "status": 200,
+   "where": [
+    "uca:calendario"
+   ]
+  },
+  "https://secretariageneral.ugr.es/sites/webugr/secretariageneral/public/ficheros/puntoCGh_calendarioacademico2627.pdf": {
+   "fails": 0,
+   "state": "ok",
+   "status": 200,
+   "where": [
+    "ugr:calendario"
+   ]
+  },
+  "https://www.uah.es/export/shared/es/admision-y-ayudas/.galleries/Descargas-Matricula/Calendario-Academico_2026-2027.pdf": {
+   "fails": 0,
+   "state": "ok",
+   "status": 200,
+   "where": [
+    "uah:calendario"
+   ]
+  },
+  "https://www.ub.edu/acad/noracad/calendarimarc2627.pdf": {
+   "fails": 0,
+   "state": "ok",
+   "status": 200,
+   "where": [
+    "ub:marc"
+   ]
+  },
+  "https://www.upv.es/entidades/SESTU/ciclos/U0991041.pdf": {
+   "fails": 0,
+   "state": "ok",
+   "status": 200,
+   "where": [
+    "upv:calendario"
+   ]
+  },
+  "https://www.us.es/sites/default/files/secretaria-general/bous/files/2026_12_03Acuerdo10.3CG2026.04.14_firmado_0.pdf": {
+   "fails": 0,
+   "state": "ok",
+   "status": 200,
+   "where": [
+    "us:bous"
+   ]
+  },
+  "https://www.uv.es/graus/calendaris/calendari-academic-26-27.pdf": {
+   "fails": 0,
+   "state": "ok",
+   "status": 200,
+   "where": [
+    "uv:calendario"
+   ]
+  }
+ }
+}

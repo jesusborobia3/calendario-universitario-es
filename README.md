@@ -2,6 +2,8 @@
 
 El calendario académico 2026-2027 de las universidades españolas en ICS, JSON y CSV: clases de cada cuatrimestre, ventanas de exámenes (ordinaria y extraordinaria), periodos no lectivos y fin de curso.
 
+**Web:** https://jesusborobia3.github.io/calendario-universitario-es/ (una ficha por universidad con suscripción `webcal`, Google Calendar o descarga del `.ics`).
+
 Cada fecha sale del PDF oficial que aprueba la universidad, con su enlace y el sha256 del archivo que se leyó. Las universidades lo publican solo en PDF; aquí está en un formato que puedes suscribir en Google Calendar, Outlook o el móvil.
 
 **Ojo:** es el calendario general. Si la universidad deja las clases a cada centro (como la UCA), solo verás el semestre como periodo hábil (`semestre`), sin clases ni exámenes ordinarios. Muchas facultades fijan sus propias fechas de examen y su fiesta de centro. Si no coinciden, manda el de tu facultad.
@@ -28,8 +30,16 @@ Cada fecha sale del PDF oficial que aprueba la universidad, con su enlace y el s
 python -m venv .venv && .venv/bin/pip install -r requirements.txt
 .venv/bin/python -m calu validate   # comprueba los YAML
 .venv/bin/python -m calu build      # genera dist/ics/<id>.ics, dist/universidades.json y dist/eventos.csv
+.venv/bin/python -m calu site _site   # la web: index.html + ICS + JSON + CSV
+.venv/bin/python -m calu links        # descarga cada fuente y compara el sha256 (estado en data/links.json)
 .venv/bin/python -m pytest
 ```
+
+## Automatización
+
+- `ci.yml`: en cada PR valida los YAML, pasa los tests y genera la web.
+- `pages.yml`: en cada push a `main` publica la web en GitHub Pages.
+- `links.yml`: los viernes descarga cada PDF oficial. Si cambia su hash (una corrección, un anexo nuevo) o una fuente cae dos semanas seguidas, abre una issue `source-check` para releer las fechas.
 
 ## Licencia
 
