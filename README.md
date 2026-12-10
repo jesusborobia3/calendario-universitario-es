@@ -16,6 +16,9 @@ Cada fecha sale del PDF oficial que aprueba la universidad, con su enlace y el s
 | Universidad de Cádiz (UCA) | grado (semestres y periodos inhábiles; clases y exámenes, según el centro) | [PDF](https://secretariageneral.uca.es/wp-content/uploads/2026/06/Calendario_academico_26-27_version_actualizada_26mayo2026.pdf) |
 | Universidad de Sevilla (US) | grado (caso general) | [BOUS 12/2026](https://www.us.es/sites/default/files/secretaria-general/bous/files/2026_12_03Acuerdo10.3CG2026.04.14_firmado_0.pdf) |
 | Universitat de Barcelona (UB) | grado (calendario marco: semestres y evaluación única; la reevaluación, según el centro) | [PDF](https://www.ub.edu/acad/noracad/calendarimarc2627.pdf) |
+| Universidad Complutense de Madrid (UCM) | grado (calendario de organización docente; festivos, aparte) | [BOUC n.º 5/2026](https://bouc.ucm.es/completos/2026/5.pdf) |
+| Universitat Politècnica de València (UPV) | grado (semestres con la evaluación dentro; fechas del Campus de Vera) | [PDF](https://www.upv.es/entidades/SESTU/ciclos/U0991041.pdf) |
+| Universidad de Valladolid (UVa) | grado (solo cuatrimestres; exámenes y no lectivos, según el centro) | [Tablón de la sede](https://portal.sede.uva.es/documento-tablon/c286a9ab-fee8-4feb-8f9d-08f8ddfea94f) |
 
 ¿Falta la tuya? Copia `data/uv.yaml`, cambia las fechas por las del PDF oficial y abre una PR. El validador exige la URL https del PDF, la fecha de publicación y su sha256 (`sha256sum archivo.pdf`).
 

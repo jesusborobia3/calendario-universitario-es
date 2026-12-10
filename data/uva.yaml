@@ -1,0 +1,24 @@
+# Universidad de Valladolid, curso 2026-2027. Calendario académico aprobado por la Comisión Permanente del
+# Consejo de Gobierno el 20-02-2026, publicado en el Tablón Electrónico de la sede. Solo grado.
+# Cada cuatrimestre es un periodo lectivo con clases y exámenes; los centros fijan las fechas de examen, así que se usan periodos `semestre`.
+id: uva
+name: Universidad de Valladolid
+short: UVa
+region: ES-CL
+course: 2026-2027
+programs: [grado]
+sources:
+  sede:
+    title: "Calendario Académico 2026-2027 (Universidad de Valladolid; Comisión Permanente del Consejo de Gobierno de 20-02-2026; Tablón Electrónico de Anuncios)"
+    url: https://portal.sede.uva.es/documento-tablon/c286a9ab-fee8-4feb-8f9d-08f8ddfea94f
+    published: 2026-02-20   # fecha del acuerdo; el tablón no da fecha de publicación en el PDF
+    sha256: 794f5ef18d093e627ffee1f328957c0c2f25dd65c5575497f7f30de38c2e6447
+notes:
+  - "Los días no lectivos solo aparecen marcados en color en el calendario del PDF y no se incluyen. Se suman las fiestas nacionales, autonómicas y locales del calendario laboral y la fiesta patronal de cada centro."
+  - "Cada Junta de Centro fija las fechas de examen dentro del cuatrimestre: manda el calendario de tu centro (Valladolid, Palencia, Segovia y Soria publican el suyo)."
+  - "Cierre de actas de grado: 1.er cuatrimestre, 25-01 (1.ª convocatoria) y 9-02-2027 (2.ª); 2.º cuatrimestre y anuales, 18-06 y 1-07-2027 (ampliable al 2-07). TFG y TFM: 2-07 y 23-07-2027."
+  - "El máster empieza el 16-09-2026. La apertura solemne del curso la fija la Junta de Castilla y León."
+  - "El calendario no fija una fecha de fin de curso."
+events:
+  - {type: semestre, start: 2026-09-07, end: 2027-02-05, semester: 1, name: "Primer cuatrimestre (clases y exámenes)", source: sede, ref: "Primer cuatrimestre: periodo lectivo para el desarrollo de las clases presenciales y exámenes, del 7 de septiembre de 2026 al 5 de febrero de 2027"}
+  - {type: semestre, start: 2027-02-08, end: 2027-06-25, semester: 2, name: "Segundo cuatrimestre (clases y exámenes)", source: sede, ref: "Segundo cuatrimestre: periodo lectivo para el desarrollo de las clases presenciales y exámenes, del 8 de febrero al 25 de junio de 2027"}

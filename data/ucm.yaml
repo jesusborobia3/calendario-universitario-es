@@ -1,0 +1,31 @@
+# Universidad Complutense de Madrid, curso 2026-2027. Calendario de organización docente
+# (Acuerdo del Consejo de Gobierno de 17-02-2026, BOUC n.º 5 de 02-03-2026, pág. 31 del PDF). Solo grado.
+id: ucm
+name: Universidad Complutense de Madrid
+short: UCM
+region: ES-MD
+course: 2026-2027
+programs: [grado]
+sources:
+  bouc5:
+    title: "Acuerdo del Consejo de Gobierno, de 17 de febrero de 2026, por el que se aprueba el calendario de organización docente del curso académico 2026-2027 (BOUC n.º 5, de 2 de marzo de 2026)"
+    url: https://bouc.ucm.es/completos/2026/5.pdf
+    published: 2026-03-02
+    sha256: 2ad09c8ad9c71b2e6726dbbe21e26943c70b486325bd54a6f962da33f9029c2f
+notes:
+  - "Las facultades podían pedir modificaciones menores al Vicerrectorado antes del 15-05-2026 y las publican en su web: manda el calendario de tu facultad."
+  - "Se recomienda que las clases de primer curso de grado empiecen a partir del 7-09-2026."
+  - "Los festivos y la apertura de curso van en otro documento (calendario académico, Comisión Permanente de 11-03-2026, BOUC n.º 6) y no se incluyen."
+  - "El máster tiene otras fechas en el mismo acuerdo (clases del 21-09 al 18-12-2026 y del 25-01 al 7-05-2027) y no se incluye."
+  - "El acuerdo no fija una fecha de fin de curso. Los TFG, TFM y prácticas externas pueden llevar la convocatoria extraordinaria a septiembre en casos justificados."
+events:
+  - {type: clases, start: 2026-09-02, end: 2026-12-11, semester: 1, name: "Clases del primer semestre", source: bouc5, ref: "Primer semestre, grado: del 2 de septiembre al 11 de diciembre de 2026, ambos inclusive"}
+  - {type: examenes_ordinaria, start: 2026-12-14, end: 2026-12-18, semester: 1, name: "Exámenes del primer semestre (primera parte)", source: bouc5, ref: "Periodo de exámenes del primer semestre: del 14 al 18 de diciembre de 2026"}
+  - {type: vacaciones, start: 2026-12-21, end: 2027-01-07, name: "Vacaciones de Navidad", source: bouc5, ref: "Vacaciones de Navidad: del 21 de diciembre de 2026 al 7 de enero de 2027, ambos inclusive"}
+  - {type: examenes_ordinaria, start: 2027-01-08, end: 2027-01-15, semester: 1, name: "Exámenes del primer semestre (segunda parte)", source: bouc5, ref: "Periodo de exámenes del primer semestre: ... y del 8 al 15 de enero de 2027, ambos inclusive"}
+  - {type: clases, start: 2027-01-18, end: 2027-05-07, semester: 2, name: "Clases del segundo semestre", source: bouc5, ref: "Segundo semestre, grado: del 18 de enero al 7 de mayo de 2027, ambos inclusive"}
+  - {type: vacaciones, start: 2027-03-19, end: 2027-03-29, name: "Vacaciones de Semana Santa", source: bouc5, ref: "Vacaciones de Semana Santa: del 19 al 29 de marzo de 2027, ambos inclusive"}
+  - {type: examenes_ordinaria, start: 2027-05-10, end: 2027-05-28, semester: 2, name: "Exámenes ordinarios del segundo semestre y anuales", source: bouc5, ref: "Periodo ordinario de exámenes del segundo semestre y anuales: del 10 al 28 de mayo de 2027"}
+  - {type: examenes_extraordinaria, start: 2027-06-14, end: 2027-06-25, name: "Convocatoria extraordinaria", source: bouc5, ref: "Periodo extraordinario de exámenes: del 14 al 25 de junio de 2027, ambos inclusive"}
+  - {type: no_lectivo, start: 2027-07-15, end: 2027-07-23, name: "No lectivo (con actividad académica: órganos de gobierno, comisiones)", source: bouc5, ref: "días no lectivos en los que se pueda realizar actividad académica (del 15 al 23 de julio de 2027)"}
+  - {type: vacaciones, start: 2027-07-24, end: 2027-07-31, name: "Periodo vacacional", source: bouc5, ref: "días no lectivos que se corresponden con los periodos vacacionales (del 24 al 31 de julio de 2027)"}

@@ -1,0 +1,40 @@
+# Universitat Politècnica de València, curso 2026-2027. Calendario académico del Vicerrectorado de Estudiantes
+# y Emprendimiento (Consejo de Gobierno de 18-12-2025, modificado el 30-06-2026), apartados 2.10, 2.11, 5 y 6. Solo grado.
+# La UPV no fija clases ni exámenes ordinarios por separado: cada semestre incluye la evaluación, así que se usan periodos `semestre`.
+# Las fechas por campus se dan para el Campus de Vera (València); Gandía y Alcoy, en notes.
+id: upv
+name: Universitat Politècnica de València
+short: UPV
+region: ES-VC
+course: 2026-2027
+programs: [grado]
+sources:
+  calendario:
+    title: "Calendario Académico curso 2026-2027 (UPV; Consejo de Gobierno de 18-12-2025, modificado en Consejo de Gobierno de 30-06-2026)"
+    url: https://www.upv.es/entidades/SESTU/ciclos/U0991041.pdf
+    published: 2026-06-30   # última modificación aprobada; el servidor da Last-Modified 03-12-2026
+    sha256: f725a61988f0f96f1ed2788664d44ba9e50508686a25e1b440b0e97d35d807c1
+notes:
+  - "El curso empieza el 1-09-2026; las jornadas de acogida son el 3 y el 4-09."
+  - "Las ERT (escuelas) pueden hacer actos de evaluación del 1 al 5-02-2027 (primer semestre) y del 28-06 al 2-07-2027 (segundo)."
+  - "El segundo periodo de actos extraordinarios de evaluación lo fija cada escuela o facultad."
+  - "Gandía: Fallas del 17 al 19-03, Semana Santa del 25-03 al 5-04 y fiestas locales el 5-10-2026 y el 5-04-2027."
+  - "Alcoy: Semana Santa del 25-03 al 4-04, fiestas de San Jorge del 23 al 26-04-2027, sin Fallas; cambios de horario el 10-03, el 19-04 y el 7-06-2027."
+  - "Campus de Vera y Gandía: el martes 16-03-2027 se da horario de viernes."
+  - "Cada centro fija además el día de su patrón, que es festivo."
+  - "Para actividades académicas autorizadas fuera de plazo, el fin de curso es el 30-09-2027."
+events:
+  - {type: semestre, start: 2026-09-07, end: 2027-01-29, semester: 1, name: "Primer semestre (clases y evaluación)", source: calendario, ref: "2.10: inicio de clases 7 de septiembre de 2026; fin primer semestre 29 de enero de 2027"}
+  - {type: festivo, start: 2026-10-09, name: "Día de la Comunitat Valenciana", source: calendario, ref: "6.1: 9 de octubre de 2026 (viernes)"}
+  - {type: festivo, start: 2026-10-12, name: "Fiesta Nacional de España", source: calendario, ref: "6.1: 12 de octubre de 2026 (lunes)"}
+  - {type: examenes_extraordinaria, start: 2026-11-02, end: 2026-11-20, name: "Actos extraordinarios de evaluación (primer periodo)", source: calendario, ref: "2.11.2, primer período: período de exámenes del 2 al 20 de noviembre de 2026"}
+  - {type: festivo, start: 2026-12-08, name: "Inmaculada Concepción", source: calendario, ref: "6.1: 8 de diciembre de 2026 (martes)"}
+  - {type: vacaciones, start: 2026-12-23, end: 2027-01-06, name: "Vacaciones de Navidad", source: calendario, ref: "5.1: desde el 23 de diciembre de 2026 al 6 de enero de 2027 (ambos inclusive)"}
+  - {type: festivo, start: 2027-01-22, name: "San Vicente Mártir (fiesta local, Campus de Vera)", source: calendario, ref: "6.1: 22 de enero de 2027 (viernes), Festividad Local (Campus de Vera)"}
+  - {type: semestre, start: 2027-02-01, end: 2027-06-25, semester: 2, name: "Segundo semestre (clases y evaluación)", source: calendario, ref: "2.10: inicio segundo semestre 1 de febrero de 2027; fin segundo semestre 25 de junio de 2027"}
+  - {type: vacaciones, start: 2027-03-17, end: 2027-03-19, name: "Fallas (Campus de Vera y Gandía)", source: calendario, ref: "5.2: Fallas, Campus de Valencia y Gandía, del 17 al 19 de marzo de 2027"}
+  - {type: vacaciones, start: 2027-03-25, end: 2027-04-05, name: "Vacaciones de Semana Santa (Campus de Vera y Gandía)", source: calendario, ref: "5.3: Campus de Valencia y Gandía, del 25 de marzo al 5 de abril de 2027"}
+  - {type: festivo, start: 2027-06-24, name: "San Juan", source: calendario, ref: "6.1: 24 de junio de 2027 (jueves)"}
+  - {type: examenes_extraordinaria, start: 2027-07-22, end: 2027-07-31, name: "Actos extraordinarios de evaluación (tercer periodo, julio)", source: calendario, ref: "2.11.2, tercer período: del 22 de julio al 3 de septiembre de 2027 (excepto agosto)"}
+  - {type: fin_curso, start: 2027-08-31, name: "Fin del curso académico", source: calendario, ref: "2.10: fin de curso 31 de agosto de 2027"}
+  - {type: examenes_extraordinaria, start: 2027-09-01, end: 2027-09-03, name: "Actos extraordinarios de evaluación (tercer periodo, septiembre)", source: calendario, ref: "2.11.2, tercer período: del 22 de julio al 3 de septiembre de 2027 (excepto agosto)"}

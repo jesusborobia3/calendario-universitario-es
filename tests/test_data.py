@@ -126,3 +126,29 @@ def test_ub_marco_sin_fin_de_curso():
 def test_fin_curso_opcional():
     raw = mod(lambda r: r["events"].pop(3))
     assert not any(e.type == "fin_curso" for e in parse(raw).events)
+
+
+def test_ucm_examenes_partidos_por_navidad():
+    ucm = {u.id: u for u in load_all()}["ucm"]
+    ex1 = sorted((e.start, e.end) for e in ucm.events if e.type == "examenes_ordinaria" and e.semester == 1)
+    assert ex1 == [(dt.date(2026, 12, 14), dt.date(2026, 12, 18)), (dt.date(2027, 1, 8), dt.date(2027, 1, 15))]
+    navidad = next(e for e in ucm.events if e.name == "Vacaciones de Navidad")
+    assert ex1[0][1] < navidad.start and navidad.end < ex1[1][0]
+    clases = sorted((e.start, e.end) for e in ucm.events if e.type == "clases")
+    assert clases == [(dt.date(2026, 9, 2), dt.date(2026, 12, 11)), (dt.date(2027, 1, 18), dt.date(2027, 5, 7))]
+
+
+def test_upv_semestres_y_tercer_periodo_sin_agosto():
+    upv = {u.id: u for u in load_all()}["upv"]
+    sem = sorted((e.start, e.end) for e in upv.events if e.type == "semestre")
+    assert sem == [(dt.date(2026, 9, 7), dt.date(2027, 1, 29)), (dt.date(2027, 2, 1), dt.date(2027, 6, 25))]
+    extra = [e for e in upv.events if e.type == "examenes_extraordinaria"]
+    assert not any(e.start.month == 8 or e.end.month == 8 for e in extra)
+    assert [e.start for e in upv.events if e.type == "fin_curso"] == [dt.date(2027, 8, 31)]
+
+
+def test_uva_solo_cuatrimestres():
+    uva = {u.id: u for u in load_all()}["uva"]
+    assert sorted((e.start, e.end) for e in uva.events) == [
+        (dt.date(2026, 9, 7), dt.date(2027, 2, 5)), (dt.date(2027, 2, 8), dt.date(2027, 6, 25))]
+    assert any("no lectivos" in n for n in uva.notes)
