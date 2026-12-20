@@ -221,7 +221,7 @@ tr.past { color: var(--muted); }
 details { margin: .3rem 0; }
 .small { font-size: .85rem; color: var(--muted); }
 footer { margin-top: 2rem; color: var(--muted); font-size: .9rem; }
-@media (max-width: 640px) { td.d { white-space: normal; } }
+@media (max-width: 640px) { td.d { white-space: normal; } table { font-size: .85rem; } th, td { padding: .25rem; overflow-wrap: anywhere; } }
 """
 
 
