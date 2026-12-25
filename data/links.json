@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-18",
+ "checked": "2026-12-25",
  "links": {
   "https://bouc.ucm.es/completos/2026/5.pdf": {
    "fails": 0,
@@ -18,9 +18,10 @@
    ]
   },
   "https://secretariageneral.uca.es/wp-content/uploads/2026/06/Calendario_academico_26-27_version_actualizada_26mayo2026.pdf": {
-   "fails": 0,
-   "state": "ok",
-   "status": 200,
+   "error": "URLError",
+   "fails": 1,
+   "state": "flaky",
+   "status": 0,
    "where": [
     "uca:calendario"
    ]
@@ -50,9 +51,10 @@
    ]
   },
   "https://www.upv.es/entidades/SESTU/ciclos/U0991041.pdf": {
-   "fails": 0,
-   "state": "ok",
-   "status": 200,
+   "error": "URLError",
+   "fails": 1,
+   "state": "flaky",
+   "status": 0,
    "where": [
     "upv:calendario"
    ]
